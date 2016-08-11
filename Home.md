@@ -7,3 +7,6 @@ Otros (por favor agreguen los que consideren relevantes)
 También pueden asomarse a 
 * * https://en.wikipedia.org/wiki/List_of_programming_languages 
 * * https://en.wikipedia.org/wiki/Timeline_of_programming_languages
+
+
+https://www.coursera.org/learn/object-oriented-java#
