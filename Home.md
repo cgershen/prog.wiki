@@ -17,4 +17,6 @@ https://docs.oracle.com/javase/tutorial/java/concepts/
 
 https://www.coursera.org/learn/object-oriented-java#
 
-http://www.nervousnet.ethz.ch 
+Nervousnet: http://www.nervousnet.ethz.ch 
+Posibles aplicaciones: reporte colectivo de baches, heces de perro, etc. estilo https://www.ushahidi.com 
+Instrumentos para regular/reportar el comportamiento de ciudadanos (conductores, peatones, etc.)
