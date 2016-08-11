@@ -1,0 +1,9 @@
+El lenguaje que no me acordaba era Scala https://en.wikipedia.org/wiki/Scala_(programming_language)
+
+Otros (por favor agreguen los que consideren relevantes)
+* * https://en.wikipedia.org/wiki/Scheme_(programming_language)
+* * https://en.wikipedia.org/wiki/Haskell_(programming_language)
+
+También pueden asomarse a 
+* * https://en.wikipedia.org/wiki/List_of_programming_languages 
+* * https://en.wikipedia.org/wiki/Timeline_of_programming_languages
