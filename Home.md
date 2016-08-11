@@ -1,3 +1,5 @@
+## 2016-08-09
+
 El lenguaje que no me acordaba era Scala https://en.wikipedia.org/wiki/Scala_(programming_language)
 
 Otros (por favor agreguen los que consideren relevantes)
@@ -9,6 +11,7 @@ También pueden asomarse a
 * * https://en.wikipedia.org/wiki/Timeline_of_programming_languages
 
 
+## 2016-08-09
 
 https://docs.oracle.com/javase/tutorial/java/concepts/
 
