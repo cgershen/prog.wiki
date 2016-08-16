@@ -20,3 +20,9 @@ https://www.coursera.org/learn/object-oriented-java#
 Nervousnet: http://www.nervousnet.ethz.ch 
 * * Posibles aplicaciones: reporte colectivo de baches, heces de perro, etc. estilo https://www.ushahidi.com 
 * * Instrumentos para regular/reportar el comportamiento de ciudadanos (conductores, peatones, etc.)
+
+
+## 2016-08-16
+
+Simulador de metros (Gustavo, Jorge)
+
