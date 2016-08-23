@@ -26,3 +26,7 @@ Nervousnet: http://www.nervousnet.ethz.ch
 
 Simulador de metros (Gustavo, Jorge)
 
+
+## 2016-08-23
+
+https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html
