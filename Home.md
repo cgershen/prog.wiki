@@ -30,3 +30,16 @@ Simulador de metros (Gustavo, Jorge)
 ## 2016-08-23
 
 https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html
+
+
+## 2016-08-30
+
+https://en.wikipedia.org/wiki/Client–server_model
+https://en.wikipedia.org/wiki/Software_design_pattern
+http://ccs17.unam.mx/
+
+https://www.gotinder.com/
+https://www.happn.com/
+http://www.scruff.com
+https://www.dating.com
+http://www.matchmaker.com/es/
