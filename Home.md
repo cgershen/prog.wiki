@@ -43,3 +43,7 @@ https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html
 * http://www.scruff.com
 * https://www.dating.com
 * http://www.matchmaker.com/es/
+
+## 2016-09-08
+
+* Para mapas, checar http://www.gvsig.com/en Open Source, pero al parecer sólo para Android...
