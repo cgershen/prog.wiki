@@ -47,3 +47,8 @@ https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html
 ## 2016-09-08
 
 * Para mapas, checar http://www.gvsig.com/en Open Source, pero al parecer sólo para Android...
+
+
+## 2016-10-25
+
+http://www.mksmart.org/transport/
