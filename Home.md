@@ -17,3 +17,9 @@
 ## 2018-08-23
 
 * http://cs.lmu.edu/~ray/notes/javanetexamples/
+
+## 2018-09-11
+
+* https://en.wikipedia.org/wiki/Model–view–controller
+* https://en.wikipedia.org/wiki/Software_design_pattern
+* https://en.wikipedia.org/wiki/Anti-pattern
