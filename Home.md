@@ -23,3 +23,8 @@
 * https://en.wikipedia.org/wiki/Model–view–controller
 * https://en.wikipedia.org/wiki/Software_design_pattern
 * https://en.wikipedia.org/wiki/Anti-pattern
+
+## 2018-09-13
+
+* https://drive.google.com/open?id=1I7Kgrr1JZZMbuwMlOLr82dslueBKEJuD
+* https://drive.google.com/open?id=19uhGeS2RUO_1AX_Udlf1VvgSlpywM0QP
